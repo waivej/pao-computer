@@ -1,0 +1,5 @@
+pygame
+opencv-python
+picamera2
+adafruit-circuitpython-neotrellis
+adafruit-blinka
